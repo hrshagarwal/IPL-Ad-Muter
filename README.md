@@ -50,4 +50,4 @@ python main.py
 
 ---
 
-Let me know if you'd like help modifying the code to handle brief logo disappearance or background optimization next.
+
